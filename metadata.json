@@ -1,0 +1,7 @@
+{
+  "name": "StoneSpace - Premium Marble & Tiles Showroom",
+  "description": "A high-end marketing and catalogue website for a luxury stone showroom, featuring an AI-powered product discovery assistant, responsive design, and robust lead generation tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
